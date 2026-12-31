@@ -1,0 +1,15 @@
+# only source code goes into the repository: no binaries, data, certificates or personal settings
+/*.exe
+/bin/
+/apps/
+/data/
+/etc/
+/logs/
+/tmp/
+/ssl/
+/www/
+/backups/
+/dist/
+devyar.ini
+# private notes
+/README.fa.md

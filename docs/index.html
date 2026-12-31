@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevYar: web development on Windows, ready in one click</title>
+<meta name="description" content="Open source Windows environment: Apache, PHP, MySQL, phpMyAdmin with trusted HTTPS, plus Python and Node.js projects.">
+<link rel="icon" href="images/logo.png">
+<style>
+  :root { --bg:#0e0f14; --surface:#171820; --line:#2c2e3a; --text:#f3f4f8; --muted:#9a9daf; --accent:#7c6cff; --good:#2fcb8a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif; }
+  main { max-width:1040px; margin:0 auto; padding:0 20px 64px; }
+  header { text-align:center; padding:72px 20px 40px; background:radial-gradient(900px 420px at 50% -80px, rgba(124,108,255,.28), transparent 70%); }
+  header img { width:88px; height:88px; }
+  h1 { font-size:clamp(32px,6vw,56px); line-height:1.15; margin:18px 0 12px; }
+  h2 { font-size:28px; margin:64px 0 20px; text-align:center; }
+  p.lead { color:var(--muted); font-size:19px; max-width:640px; margin:0 auto 28px; }
+  .button { display:inline-block; padding:13px 26px; border-radius:12px; text-decoration:none; font-weight:600; margin:6px; }
+  .primary { background:var(--accent); color:#fff; }
+  .ghost { border:1px solid var(--line); color:var(--text); }
+  .button:hover, .button:focus-visible { filter:brightness(1.15); }
+  .meta { color:var(--muted); font-size:14px; margin-top:14px; }
+  .shot { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:14px; box-shadow:0 30px 80px rgba(0,0,0,.45); }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px; }
+  .card h3 { margin:0 0 8px; font-size:18px; }
+  .card p { margin:0; color:var(--muted); }
+  .chips { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; padding:0; list-style:none; }
+  .chips li { border:1px solid var(--line); background:var(--surface); border-radius:999px; padding:7px 16px; }
+  code { background:#22232d; border-radius:6px; padding:1px 6px; }
+  footer { text-align:center; color:var(--muted); border-top:1px solid var(--line); padding:28px 20px; font-size:14px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <img src="images/logo.png" alt="">
+  <h1>Your sites, running.<br>No setup.</h1>
+  <p class="lead">DevYar is a small, open source web development environment for Windows: drop a folder, open <code>https://name.localhost</code>.</p>
+  <a class="button primary" href="https://github.com/hhtuser/DevYar/releases/latest">Download for Windows</a>
+  <a class="button ghost" href="https://github.com/hhtuser/DevYar">View on GitHub</a>
+  <div class="meta">Version 0.1 &middot; Windows 10 and 11, 64-bit &middot; MIT license</div>
+</header>
+<main>
+  <img class="shot" src="images/projects.png" alt="DevYar showing a list of projects, each with its own HTTPS address">
+
+  <h2>Everything a site needs</h2>
+  <div class="grid">
+    <div class="card"><h3>Ready after install</h3><p>Apache, PHP 8.5, MySQL 8.4 LTS and phpMyAdmin are inside the installer.</p></div>
+    <div class="card"><h3>Trusted HTTPS</h3><p>A certificate authority made on your computer. No browser warnings.</p></div>
+    <div class="card"><h3>Any version</h3><p>Switch PHP, Apache and MySQL versions, and download new ones from the app.</p></div>
+    <div class="card"><h3>Python and Node</h3><p>One click creates the environment, installs packages and starts the dev server.</p></div>
+    <div class="card"><h3>Databases</h3><p>phpMyAdmin, backup and restore in a click.</p></div>
+    <div class="card"><h3>Private</h3><p>Servers listen on your computer only. No accounts, no nag screens.</p></div>
+  </div>
+
+  <h2>Runs what you build with</h2>
+  <ul class="chips">
+    <li>PHP</li><li>Laravel</li><li>Symfony</li><li>WordPress</li><li>React</li><li>Vue</li><li>Angular</li><li>Next.js</li>
+    <li>Django</li><li>Flask</li><li>FastAPI</li><li>Go</li><li>.NET</li><li>Rails</li><li>Docker Compose</li>
+  </ul>
+
+  <h2>Tune it your way</h2>
+  <div class="grid">
+    <img class="shot" src="images/php.png" alt="PHP version, settings and extensions">
+    <img class="shot" src="images/tools.png" alt="New project, database backup and add-ons">
+  </div>
+</main>
+<footer>DevYar 0.1 &middot; <a href="https://github.com/hhtuser/DevYar">github.com/hhtuser/DevYar</a></footer>
+</body>
+</html>
